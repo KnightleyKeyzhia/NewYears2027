@@ -50,6 +50,6 @@ window.CONFIG = {
     { name: "Dec", photos: 2 }
   ],
 
-  finaleTitle: "Gotchu pantat.",
+  finaleTitle: "My Baobei.",
   finaleText: "I didn't start the year with you, but I'm glad I'm ending it with you"
 };
