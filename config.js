@@ -51,5 +51,5 @@ window.CONFIG = {
   ],
 
   finaleTitle: "Gotchu pantat.",
-  finaleText: "Whatever 2027 brings, I will always be there for you. Happy New Year, Baobei."
+  finaleText: "I didn't start the year with you, but I'm glad I'm ending it with you"
 };
