@@ -3,22 +3,22 @@ window.CONFIG = {
   // The lock: any digits, any length (3 to 6 looks best)
   code: "2027",
   hint: "The year we are about to start",
-  lockTitle: "A little something is locked in here",
+  lockTitle: "Unlock this badboi up",
 
   // The new year screen
   title: "Happy New Year",
   year: "2027",
-  subtitle: "Another year around the sun, and I still pick you.",
+  subtitle: "I've been thinking a lot about how I want to end this year.. And I think, I want to start the year being honest about the things I’ve collected throughout this year ^^.",
 
   // Put your song beside index.html and write its file name, e.g. "song.mp3".
   // Left empty, the cassette plays a music box version of Auld Lang Syne.
-  song: "",
+  song: "stars.mp3",
 
   // What the monkey says when he swings in, one bubble per line
-  monkeySays: ["Hi! It's me.", "I got a bit lost on the way to you.", "Walk with me?"],
+  monkeySays: ["Weii", "I lost my pantat", "Let's look for em"],
 
   // What he says when he holds up the cassette
-  monkeySong: "Wait! I want to listen to our song on the way.",
+  monkeySong: "Wait! Its a long way, Let's chill while at it.",
 
   // The monkey's top speed on the path, in screens per second. Lower is slower.
   monkeySpeed: 0.45,
@@ -51,5 +51,5 @@ window.CONFIG = {
   ],
 
   finaleTitle: "Found you.",
-  finaleText: "Whatever 2027 brings, I want to walk through it next to you. Happy New Year, my love."
+  finaleText: "Whatever 2027 brings, I will always be there for you. Happy New Year, Baobei."
 };
