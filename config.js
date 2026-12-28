@@ -18,7 +18,7 @@ window.CONFIG = {
   monkeySays: ["Weii", "I lost my pantat", "Let's look for em"],
 
   // What he says when he holds up the cassette
-  monkeySong: "Wait! Its a long way, Let's chill while at it.",
+  monkeySong: "Wait! Its a long way, Let's chill while we're at it.",
 
   // The monkey's top speed on the path, in screens per second. Lower is slower.
   monkeySpeed: 0.45,
